@@ -146,6 +146,9 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-38" value="hdmi" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="680" y="430" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-42" value="CH32h417" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="290" width="70" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
