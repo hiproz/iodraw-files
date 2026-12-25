@@ -43,7 +43,7 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-10" target="orUxEBsLYAKHabAtLow4-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-39" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="orUxEBsLYAKHabAtLow4-22">
+        <mxCell id="orUxEBsLYAKHabAtLow4-39" value="USB FS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="orUxEBsLYAKHabAtLow4-22">
           <mxGeometry x="-0.2412" y="2" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
