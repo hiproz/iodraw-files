@@ -161,8 +161,11 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-42" value="usb 转串口&lt;div&gt;ch341&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="490" y="280" width="70" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="b_YJGFbWPsIwW3nt-sIG-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="b_YJGFbWPsIwW3nt-sIG-1" target="orUxEBsLYAKHabAtLow4-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="b_YJGFbWPsIwW3nt-sIG-1" value="lcd" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
-          <mxGeometry x="414" y="170" width="50" height="30" as="geometry" />
+          <mxGeometry x="320" y="170" width="50" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
