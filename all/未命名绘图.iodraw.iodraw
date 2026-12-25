@@ -107,7 +107,7 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-33" value="usb2.0&lt;div&gt;switch&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="240" y="362.5" width="60" height="47.5" as="geometry" />
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.055;entryY=0.183;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-33" target="orUxEBsLYAKHabAtLow4-14">
+        <mxCell id="orUxEBsLYAKHabAtLow4-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-33" target="orUxEBsLYAKHabAtLow4-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
