@@ -31,8 +31,8 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-8" value="USB2.0 hub" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="270" y="230" width="90" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-10" value="USB2.0 hub" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="240" width="90" height="70" as="geometry" />
+        <mxCell id="orUxEBsLYAKHabAtLow4-10" value="CH32h417" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="200" width="90" height="70" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
