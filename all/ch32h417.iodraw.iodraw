@@ -76,7 +76,7 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-13" target="orUxEBsLYAKHabAtLow4-23">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-13" value="ms2131" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="orUxEBsLYAKHabAtLow4-13" value="ms2131" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" vertex="1" parent="1">
           <mxGeometry x="280" y="440" width="60" height="75" as="geometry" />
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-14" target="orUxEBsLYAKHabAtLow4-5">
@@ -121,7 +121,7 @@
             <mxPoint x="190" y="440" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-33" value="usb2.0&lt;div&gt;switch&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="orUxEBsLYAKHabAtLow4-33" value="usb2.0&lt;div&gt;switch&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" vertex="1" parent="1">
           <mxGeometry x="240" y="362.5" width="60" height="47.5" as="geometry" />
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.012;entryY=0.538;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-33" target="orUxEBsLYAKHabAtLow4-14">
