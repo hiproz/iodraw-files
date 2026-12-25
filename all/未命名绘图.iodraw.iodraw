@@ -43,8 +43,11 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-11" value="wifi6 模组" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
           <mxGeometry x="510" y="200" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-13" target="orUxEBsLYAKHabAtLow4-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-13" value="ms2131" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="280" y="480" width="60" height="75" as="geometry" />
+          <mxGeometry x="280" y="440" width="60" height="75" as="geometry" />
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-14" target="orUxEBsLYAKHabAtLow4-5">
           <mxGeometry relative="1" as="geometry" />
