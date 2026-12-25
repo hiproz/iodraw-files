@@ -41,7 +41,10 @@
           <mxGeometry x="510" y="200" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-13" value="ms2131" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="300" y="480" width="60" height="75" as="geometry" />
+          <mxGeometry x="280" y="480" width="60" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-14" value="CH32h417" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="480" y="345" width="90" height="70" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
