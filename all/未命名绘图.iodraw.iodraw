@@ -87,6 +87,9 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-14" target="orUxEBsLYAKHabAtLow4-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-14" value="usb3.0&lt;div&gt;hub&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="510" y="350" width="60" height="127.5" as="geometry" />
         </mxCell>
