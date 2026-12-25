@@ -161,6 +161,9 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-42" value="usb 转串口&lt;div&gt;ch341&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="490" y="280" width="70" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="b_YJGFbWPsIwW3nt-sIG-1" value="lcd" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="160" width="90" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
