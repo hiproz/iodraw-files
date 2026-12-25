@@ -1,0 +1,167 @@
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36" version="24.7.17">
+  <diagram name="第 1 页" id="str9D8QzScqhwd7cSjr_">
+    <mxGraphModel dx="1147" dy="718" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="orUxEBsLYAKHabAtLow4-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="180" y="160" width="490" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" vertex="1" parent="1">
+          <mxGeometry x="170" y="330" width="20" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" vertex="1" parent="1">
+          <mxGeometry x="170" y="240" width="20" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" vertex="1" parent="1">
+          <mxGeometry x="170" y="410" width="20" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" vertex="1" parent="1">
+          <mxGeometry x="660" y="260" width="20" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-6" target="orUxEBsLYAKHabAtLow4-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-6" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="160" y="480" width="40" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-7" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="650" y="410" width="40" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-8" target="orUxEBsLYAKHabAtLow4-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-33" target="orUxEBsLYAKHabAtLow4-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-8" value="USB2.0 hub" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="220" width="60" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-10" target="orUxEBsLYAKHabAtLow4-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-10" target="orUxEBsLYAKHabAtLow4-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-39" value="USB FS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="orUxEBsLYAKHabAtLow4-22">
+          <mxGeometry x="-0.2412" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-10" target="orUxEBsLYAKHabAtLow4-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="235" />
+              <mxPoint x="380" y="320" />
+              <mxPoint x="220" y="320" />
+              <mxPoint x="220" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-10" value="CH32h417" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
+          <mxGeometry x="400" y="200" width="90" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-11" value="wifi6 模组" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="180" width="90" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-13" target="orUxEBsLYAKHabAtLow4-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="530" />
+              <mxPoint x="610" y="530" />
+              <mxPoint x="610" y="455" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-13" target="orUxEBsLYAKHabAtLow4-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-13" value="ms2131" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="280" y="440" width="60" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-14" target="orUxEBsLYAKHabAtLow4-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="440" />
+              <mxPoint x="600" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-14" value="usb3.0&lt;div&gt;hub&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="350" width="60" height="127.5" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-25" value="USBSS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-23" target="orUxEBsLYAKHabAtLow4-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="346" />
+              <mxPoint x="420" y="346" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-23" target="orUxEBsLYAKHabAtLow4-14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-23" value="usb3.0&lt;div&gt;switch&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="395" y="422.5" width="60" height="77.5" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-28" value="usb hid" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="250" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-30" value="usb disk&lt;span style=&quot;color: rgba(0, 0, 0, 0); font-family: monospace; font-size: 0px; text-align: start; white-space: nowrap;&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22usb%20hid%22%20style%3D%22text%3Bhtml%3D1%3Balign%3Dcenter%3BverticalAlign%3Dmiddle%3BwhiteSpace%3Dwrap%3Brounded%3D0%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22110%22%20y%3D%22250%22%20width%3D%2260%22%20height%3D%2230%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="425" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-31" value="atx" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="345" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-8" target="orUxEBsLYAKHabAtLow4-33">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="295" as="sourcePoint" />
+            <mxPoint x="190" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-33" value="usb2.0&lt;div&gt;switch&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="362.5" width="60" height="47.5" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.012;entryY=0.538;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-33" target="orUxEBsLYAKHabAtLow4-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="405" y="386" />
+              <mxPoint x="405" y="390" />
+              <mxPoint x="470" y="390" />
+              <mxPoint x="470" y="419" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-36" value="UVC out" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="680" y="275" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-37" value="hdmi" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="510" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-38" value="hdmi" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="680" y="430" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-42" target="orUxEBsLYAKHabAtLow4-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-42" target="orUxEBsLYAKHabAtLow4-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="340" />
+              <mxPoint x="530" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-42" value="usb 转串口&lt;div&gt;ch341&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="290" width="70" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
