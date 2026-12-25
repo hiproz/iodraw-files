@@ -40,7 +40,7 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-10" target="orUxEBsLYAKHabAtLow4-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.017;exitY=0.127;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-10" target="orUxEBsLYAKHabAtLow4-8">
+        <mxCell id="orUxEBsLYAKHabAtLow4-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-10" target="orUxEBsLYAKHabAtLow4-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-39" value="USB FS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="orUxEBsLYAKHabAtLow4-22">
@@ -58,7 +58,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-10" value="CH32h417" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="orUxEBsLYAKHabAtLow4-10" value="CH32h417" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
           <mxGeometry x="400" y="200" width="90" height="70" as="geometry" />
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-11" value="wifi6 模组" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
