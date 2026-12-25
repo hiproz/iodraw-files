@@ -110,8 +110,8 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-33" target="orUxEBsLYAKHabAtLow4-14">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="orUxEBsLYAKHabAtLow4-36" value="usb hid" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="120" y="260" width="60" height="30" as="geometry" />
+        <mxCell id="orUxEBsLYAKHabAtLow4-36" value="UVC out" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="680" y="275" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
