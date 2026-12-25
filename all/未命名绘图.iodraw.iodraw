@@ -19,6 +19,9 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-5" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" vertex="1" parent="1">
           <mxGeometry x="660" y="260" width="20" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-6" target="orUxEBsLYAKHabAtLow4-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-6" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" vertex="1" parent="1">
           <mxGeometry x="170" y="480" width="40" height="90" as="geometry" />
         </mxCell>
@@ -45,6 +48,9 @@
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-14" value="usb3.0&lt;div&gt;hub&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="480" y="345" width="60" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.419;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-13" target="orUxEBsLYAKHabAtLow4-14">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
