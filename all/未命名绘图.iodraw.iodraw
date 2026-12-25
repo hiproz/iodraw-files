@@ -47,10 +47,8 @@
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="310" y="530" />
-              <mxPoint x="495" y="530" />
-              <mxPoint x="495" y="520" />
-              <mxPoint x="670" y="520" />
-              <mxPoint x="670" y="455" />
+              <mxPoint x="610" y="530" />
+              <mxPoint x="610" y="455" />
             </Array>
           </mxGeometry>
         </mxCell>
