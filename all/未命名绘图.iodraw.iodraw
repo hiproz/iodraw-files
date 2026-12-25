@@ -40,11 +40,17 @@
         <mxCell id="orUxEBsLYAKHabAtLow4-11" value="wifi6 模组" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;" vertex="1" parent="1">
           <mxGeometry x="510" y="200" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="orUxEBsLYAKHabAtLow4-13" target="orUxEBsLYAKHabAtLow4-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-13" value="ms2131" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="280" y="480" width="60" height="75" as="geometry" />
         </mxCell>
         <mxCell id="orUxEBsLYAKHabAtLow4-14" value="usb3.0&lt;div&gt;hub&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="480" y="345" width="60" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="orUxEBsLYAKHabAtLow4-15" value="" style="shape=singleArrow;whiteSpace=wrap;html=1;arrowWidth=0.4;arrowSize=0.4;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="487.5" width="80" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
